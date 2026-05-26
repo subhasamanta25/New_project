@@ -4,20 +4,22 @@ import math
 screen=turtle.Screen()
 screen.setup(800,600)
 screen.bgcolor("black")
-screen.title("❤️")
+screen.title("❤️ Romantic Heart Animation ❤️")
 
+screen.tracer(0)
+
+#--------------------TURTLE SETUP---------------------
 t=turtle.Turtle()
-t.color("white")
+#t.color("white")
 t.speed(0)
 t.hideturtle()
 t.width(2)
-t.penup()
-t.goto(0,0)
-t.pendown()
 
+#--------------------HEART FUNCTIONS---------------------
 def heart(scale,color):
     t.color(color)
     t.begin_fill()
+    
     for i in range(360):
         x=scale*16*math.sin(math.radians(i))**3 
         y=scale*(
@@ -27,6 +29,7 @@ def heart(scale,color):
             -math.cos(4*math.radians(i))    
         )
         t.goto(x,y)
+
     t.end_fill()
 
 t.penup()
@@ -51,7 +54,7 @@ t.penup()
 t.goto(0,-100)
 t.color("white")
 t.write(
-    "I Miss You ❤",
+    "I Love You ❤️",
     align="center",
     font=("segoe ui", 30, "bold")
 )
